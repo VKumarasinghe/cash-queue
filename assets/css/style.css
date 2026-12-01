@@ -1,0 +1,78 @@
+:root{--navy:#102C35;--emerald:#16A36A;--gold:#D5A64A;--bg:#F4F6F5;--white:#fff;--text:#263238;--muted:#78909c;--radius:16px;--shadow:0 2px 12px rgba(16,44,53,.07)}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif}
+a{color:var(--emerald)} a:hover{color:#0f8455}
+.btn-primary,.btn-emerald{background:var(--emerald);border-color:var(--emerald);color:#fff;border-radius:10px;font-weight:600}
+.btn-primary:hover,.btn-emerald:hover{background:#0f8455;border-color:#0f8455;color:#fff}
+.btn-outline-primary{color:var(--emerald);border-color:var(--emerald);border-radius:10px}
+.btn-outline-primary:hover{background:var(--emerald);border-color:var(--emerald)}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:#102C35;font-weight:600;border-radius:10px}
+.btn-gold:hover{background:#c4953b;color:#102C35}
+.btn,.form-control,.form-select{border-radius:10px}
+.form-control:focus,.form-select:focus{border-color:var(--emerald);box-shadow:0 0 0 .2rem rgba(22,163,106,.18)}
+.form-label{font-weight:600;font-size:.88rem}
+
+/* Sidebar */
+.sidebar{position:fixed;top:0;left:0;bottom:0;width:260px;background:var(--navy);color:#cfd8dc;display:flex;flex-direction:column;padding:20px 14px;z-index:1040;transition:transform .25s}
+.sidebar .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;padding:4px 8px 24px}
+.sidebar .brand strong{display:block;letter-spacing:2px;font-size:1.05rem}
+.sidebar .brand small{display:block;color:var(--gold);font-size:.62rem;line-height:1.2}
+.sidebar .nav-link{color:#b0bec5;border-radius:10px;padding:11px 14px;display:flex;align-items:center;gap:12px;font-weight:500;margin-bottom:4px}
+.sidebar .nav-link:hover{background:rgba(255,255,255,.07);color:#fff}
+.sidebar .nav-link.active{background:var(--emerald);color:#fff;box-shadow:0 4px 12px rgba(22,163,106,.35)}
+.sidebar-bottom{margin-top:auto;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}
+.sidebar-backdrop{display:none}
+.main-wrap{margin-left:260px;min-height:100vh;display:flex;flex-direction:column}
+.topbar{background:var(--white);display:flex;align-items:center;gap:14px;padding:14px 28px;position:sticky;top:0;z-index:1020;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.page-title{font-size:1.35rem;font-weight:700;margin:0;color:var(--navy)}
+.user-chip{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:600}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--gold);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.content{padding:26px 28px;flex:1}
+.app-footer{padding:16px;text-align:center;color:var(--muted);font-size:.8rem}
+@media(max-width:991px){
+  .sidebar{transform:translateX(-100%)} .sidebar.open{transform:none}
+  .sidebar-backdrop.show{display:block;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:1030}
+  .main-wrap{margin-left:0}.content{padding:18px 14px}.topbar{padding:12px 14px}
+}
+
+/* Cards */
+.cq-card{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);border:0;padding:22px}
+.cq-card h5,.cq-card .card-title{font-weight:700;color:var(--navy);font-size:1.05rem}
+.stat-card{display:flex;align-items:center;gap:16px;background:var(--white);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);height:100%}
+.stat-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0}
+.stat-icon.green{background:rgba(22,163,106,.12);color:var(--emerald)}
+.stat-icon.red{background:rgba(229,57,53,.12);color:#e53935}
+.stat-icon.gold{background:rgba(213,166,74,.18);color:#b8860b}
+.stat-icon.navy{background:rgba(16,44,53,.1);color:var(--navy)}
+.stat-label{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.6px;font-weight:600}
+.stat-value{font-size:1.45rem;font-weight:700;color:var(--navy);line-height:1.2}
+.stat-card.hero{background:linear-gradient(135deg,var(--navy),#1b4a58);}
+.stat-card.hero .stat-label{color:#9fb8c0}.stat-card.hero .stat-value{color:#fff}
+.stat-card.hero .stat-icon{background:rgba(213,166,74,.2);color:var(--gold)}
+
+/* Tables */
+.cq-table{margin:0}
+.cq-table thead th{background:#f0f4f3;color:var(--navy);font-size:.78rem;text-transform:uppercase;letter-spacing:.5px;border:0;padding:12px 14px;white-space:nowrap}
+.cq-table td{padding:13px 14px;vertical-align:middle;border-color:#eef1f0}
+.cq-table tbody tr:hover{background:#fafcfb}
+.amount-income{color:var(--emerald);font-weight:700}.amount-expense{color:#e53935;font-weight:700}.amount-transfer{color:#546e7a;font-weight:700}
+.badge-type{padding:5px 10px;border-radius:20px;font-size:.72rem;font-weight:600}
+.badge-Income{background:rgba(22,163,106,.12);color:var(--emerald)}
+.badge-Expense{background:rgba(229,57,53,.1);color:#e53935}
+.badge-Transfer{background:rgba(84,110,122,.12);color:#546e7a}
+.algo-badge{background:rgba(213,166,74,.18);color:#8a6a1f;border-radius:20px;padding:3px 10px;font-size:.72rem;font-weight:600}
+
+/* Progress */
+.progress{height:10px;border-radius:10px;background:#e8eeec}
+.progress-bar.ok{background:var(--emerald)}.progress-bar.warning{background:var(--gold)}.progress-bar.exceeded{background:#e53935}
+.cq-alert{border:0;border-radius:12px;box-shadow:var(--shadow)}
+.empty-state{text-align:center;padding:36px 10px;color:var(--muted)}.empty-state i{font-size:2.4rem;color:#b0bec5;display:block;margin-bottom:8px}
+.chart-box{position:relative;height:290px}
+.stack-box{border:2px dashed var(--gold);border-radius:12px;padding:12px;background:#fffbf1}
+
+/* Auth pages */
+.public-page{background:linear-gradient(135deg,var(--navy) 0%,#1b4a58 55%,var(--emerald) 160%);min-height:100vh}
+.auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.auth-card{background:#fff;border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.3);max-width:440px;width:100%;padding:36px}
+.auth-brand{text-align:center;margin-bottom:22px}
+.auth-brand strong{display:block;letter-spacing:3px;color:var(--navy);font-size:1.3rem;margin-top:8px}
+.auth-brand small{color:var(--gold);font-weight:600}
